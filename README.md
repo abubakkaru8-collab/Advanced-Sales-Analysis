@@ -45,7 +45,7 @@ Microsoft Excel · Power Query · PivotTables · Pivot charts and slicers · `GE
 
 ## Analysis view
 
-![Analysis sheet](Screenshots/02_Analysis_Sheet.png)
+![Analysis sheet](https://github.com/abubakkaru8-collab/Advanced-Sales-Analysis/blob/d8eada056705948b6132ab6b5fa94c68bcdf64aa/Screenshot%202026-12-16%20200714.png)
 
 ## Known limitations
 
