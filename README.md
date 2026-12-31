@@ -2,7 +2,7 @@
 
 An Excel data analysis project covering 1,500 sales orders (January to December 2025) from a practice dataset, with an interactive one-page dashboard.
 
-**Author:** Mohammad Osman · **Case study:** [PDF](https://github.com/abubakkaru8-collab/Advanced-Sales-Analysis/blob/c0af634bfb2c8e4430f69c7068ecce94d1312ede/Excel_Data_Analysis_Portfolio_Project.pdf) · **Workbook:** [XLSX](Excel_Analysis_Workbook.xlsx)
+**Author:** Mohammad Osman · **Case study:** [PDF](https://github.com/abubakkaru8-collab/Advanced-Sales-Analysis/blob/c0af634bfb2c8e4430f69c7068ecce94d1312ede/Excel_Data_Analysis_Portfolio_Project.pdf) · **Workbook:** [XLSX](https://github.com/abubakkaru8-collab/Advanced-Sales-Analysis/blob/c0af634bfb2c8e4430f69c7068ecce94d1312ede/Advanced_Sales_Dashboard_Practice_Data.xlsx)
 
 ![Sales dashboard](https://github.com/abubakkaru8-collab/Advanced-Sales-Analysis/blob/03005f8873a3f0cafead191fc5679033e54e6b73/Screenshot%202026-12-16%20200539.png
 )
