@@ -4,7 +4,8 @@ An Excel data analysis project covering 1,500 sales orders (January to December 
 
 **Author:** Mohammad Osman · **Case study:** [PDF](Excel_Data_Analysis_Portfolio_Project.pdf) · **Workbook:** [XLSX](Excel_Analysis_Workbook.xlsx)
 
-![Sales dashboard](Screenshots/01_Sales_Dashboard.png)
+![Sales dashboard](<img width="1918" height="1000" alt="Screenshot 2026-12-16 200539" src="https://github.com/user-attachments/assets/d7ef68db-27fd-4327-bb31-9961a172c09d" />
+)
 
 ## Objectives
 
